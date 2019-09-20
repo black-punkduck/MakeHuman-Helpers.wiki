@@ -16,3 +16,15 @@ permanently loaded.
 If you want to know the name of the table, you will find it in the custom properties:
 
 ![custom properties](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/customproperty.png)
+
+## Selection Using the Mirror Table
+
+If you have a 100% symmetric mesh, Blender does not need a mirror table. But when you work on an object with no vertices added or deleted which are not 100% symmetric it can be useful. Especially when you export an even non-symmetric character from MakeHuman you can still rely on the same order of the vertices. So you can use a table, which was basically created on a 100% symmetric mesh. 
+
+When you have a mirror table assigned to a mesh, you can select the opposite side of the mesh.
+ 
+![mirror selection by table](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorselection1.png)
+
+The result should be like this of course :blush:
+
+![result of selection](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorselection2.png)
