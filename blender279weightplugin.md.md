@@ -2,11 +2,15 @@
 
 Hint: this Documentation is under construction
 
+1. Left side, right side, as used in this document is used in a different context, so from the perspective of the object (or in MakeHuman context: the character). Left is positive X in mathematical way.
+
+2. For a correct selection of the sides, the plugin accepts for left '.l', '.L' as postfix or "LEFT", "Left", "left" as prefix. These character strings should be part of the vertex group name or shape key name, so that a corresponding group or shape key on the other side could be created. 
+
 ## Creating and Exporting a Mirror Table
 
-A mirror table should be created, when the mirroring in edit mode is finished and applied. This will be used for symmetric objects in MakeHuman only, like base mesh or proxies. The table should be saved then, best is to use the same name. The result is a text file containing all vertex numbers, the mirrored vertex number (which is the same in case of the x value equals to 0) and an 'l', 'r' or 'm' for left, right and middle position.
+A mirror table should be created, when mirroring in edit mode is finished and applied. This will be used for symmetric objects in MakeHuman only, like base mesh or proxies, but could be used for other mirrored meshes as well. The table should be saved then, best is to use the same name somewhere in that name. The result is a text file containing all vertex numbers, the mirrored vertex number (which is the same in case of the x value equals to 0) and an 'l', 'r' or 'm' for left, right and middle position.
 
-With a mesh object selected you can create the table.
+With a mesh object selected you can create this table.
 
 ![creating a mirror table](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/create_mirror_table1.png)
 
@@ -62,6 +66,23 @@ This is the main task of the tools. You changed something in the vertex groups f
 Supposed you already assigned the table it is simple to execute the mirror function (either from left side to right side or the other way round)
 
 ![mirroring vertex groups](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorvertexgroup.png)
+
+----
+## Mirroring Shape Keys
+
+Especially for meshes with corrective shape keys supporting an armature this function could be helpful. If you create a shape key on one side on an already exported character, you will have the same problem. Blender will not find all of the appropriate vertices on the other side of the x-axis. So in this case the mirror table could be used also.
+
+The procedure mirroring the shape keys is similar to the vertex groups. Let's explain it using an example. The image below is a fake showing vertices with and without usage of the shape keys. Supposed you mirror the left side to the right, a key with the name Cheek.L will be mirrored by creating a new shape key Cheek.R (if there is an existing Cheek.R, it would be deleted). A key not indicating a side (in this example MouthThin) will be symmetrised internally.
+
+![mirror a shape key, before](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorshapekey1.png)
+
+You can start mirroring of the shape keys when you select the method, either from left to right or vice versa.
+ 
+![mirror a shape key, menu](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorshapekey2.png)
+
+The result is shown in the demo picture. MouthThin now changes both sides of the mouth. There is also a new shape key, which can be used for the right cheek.
+
+![mirror a shape key, after](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorshapekey3.png)
 
 ----
 
