@@ -58,6 +58,18 @@ The result should be like this of course :blush:
 ![result of selection](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorselection2.png)
 
 ----
+## Mirroring Geometry
+
+When you do changes after you created the mesh, this function can be used to repair the mesh or to copy the changes from one side to the other. It can also be used to repair an exported makehuman character mesh.
+
+You can use this function when a mirror table is assigned.
+
+![mirroring geometry](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorgeometry.png)
+
+Of course it is rather obvious, what will happen ... :smirk:
+
+![mirroring geometry result](https://github.com/black-punkduck/MakeHuman-Helpers/blob/master/documentation/images/mirrorgeometry2.png)
+----
 
 ## Mirroring Vertex Groups
 
